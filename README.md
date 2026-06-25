@@ -1,3 +1,3 @@
-#ITI GraphQL assignment
+# ITI GraphQL assignment
 
 basic crud with mongoDB and DataLoader
